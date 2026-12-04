@@ -155,6 +155,10 @@
   "policy_rate": [
    "2026Q3",
    "2026Q4"
+  ],
+  "dloan_rate": [
+   "2026Q3",
+   "2026Q4"
   ]
  },
  "shortened": {},
@@ -386,14 +390,23 @@
    "first": "1978Q1",
    "max_rel": 0.06312053748579621,
    "at": "2026Q2"
+  },
+  "ppi_ea": {
+   "cells": 1,
+   "first": "2026Q3",
+   "max_rel": 0.00024782899628252004,
+   "at": "2026Q3"
   }
  },
  "dropped": [],
  "added": [],
  "changed": true,
- "checked": "2026-12-01",
- "fetched": "2026-12-01",
- "kept_from_cache": [],
+ "checked": "2026-12-04",
+ "fetched": "2026-12-04",
+ "kept_from_cache": [
+  "ecb_hicp_ea.csv",
+  "ecb_euribor3m.csv"
+ ],
  "failures": [],
  "last_quarter": {
   "gdp_ml": "2026Q3",
@@ -409,10 +422,10 @@
   "ppi_ea": "2026Q3",
   "oil_brent": "2026Q3"
  },
- "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in wages and productivity (Statistics Norway), national accounts (Statistics Norway)",
+ "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in wages and productivity (Statistics Norway), national accounts (Statistics Norway), producer prices (Eurostat)",
  "last_update": {
-  "date": "2026-12-01",
-  "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in wages and productivity (Statistics Norway), national accounts (Statistics Norway)",
+  "date": "2026-12-04",
+  "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in wages and productivity (Statistics Norway), national accounts (Statistics Norway), producer prices (Eurostat)",
   "new_quarters": {
    "gdp_ml": [
     "2026Q2",
@@ -569,6 +582,10 @@
    "policy_rate": [
     "2026Q3",
     "2026Q4"
+   ],
+   "dloan_rate": [
+    "2026Q3",
+    "2026Q4"
    ]
   },
   "revised": [
@@ -590,6 +607,7 @@
    "imp_trad_cur",
    "pi_defl",
    "pi_trad_defl",
+   "ppi_ea",
    "py_man",
    "py_ml",
    "t1",

@@ -163,6 +163,18 @@
  },
  "shortened": {},
  "revised": {
+  "cpi_sa": {
+   "cells": 7,
+   "first": "2022Q3",
+   "max_rel": 0.0006887086776860494,
+   "at": "2024Q2"
+  },
+  "cpi_ate_sa": {
+   "cells": 1,
+   "first": "2026Q3",
+   "max_rel": 0.0003228995812815268,
+   "at": "2026Q3"
+  },
   "gdp_ml": {
    "cells": 194,
    "first": "1978Q1",
@@ -391,6 +403,12 @@
    "max_rel": 0.06312053748579621,
    "at": "2026Q2"
   },
+  "pif_all": {
+   "cells": 1,
+   "first": "2026Q3",
+   "max_rel": 0.00047426606479897466,
+   "at": "2026Q3"
+  },
   "ppi_ea": {
    "cells": 1,
    "first": "2026Q3",
@@ -401,12 +419,9 @@
  "dropped": [],
  "added": [],
  "changed": true,
- "checked": "2026-12-08",
- "fetched": "2026-12-08",
- "kept_from_cache": [
-  "ecb_hicp_ea.csv",
-  "ecb_euribor3m.csv"
- ],
+ "checked": "2026-12-11",
+ "fetched": "2026-12-11",
+ "kept_from_cache": [],
  "failures": [],
  "last_quarter": {
   "gdp_ml": "2026Q3",
@@ -422,10 +437,10 @@
   "ppi_ea": "2026Q3",
   "oil_brent": "2026Q3"
  },
- "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in wages and productivity (Statistics Norway), national accounts (Statistics Norway), producer prices (Eurostat)",
+ "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in consumer prices (Statistics Norway), wages and productivity (Statistics Norway), national accounts (Statistics Norway), import prices (Statistics Norway), producer prices (Eurostat)",
  "last_update": {
-  "date": "2026-12-08",
-  "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in wages and productivity (Statistics Norway), national accounts (Statistics Norway), producer prices (Eurostat)",
+  "date": "2026-12-11",
+  "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in consumer prices (Statistics Norway), wages and productivity (Statistics Norway), national accounts (Statistics Norway), import prices (Statistics Norway), producer prices (Eurostat)",
   "new_quarters": {
    "gdp_ml": [
     "2026Q2",
@@ -589,6 +604,8 @@
    ]
   },
   "revised": [
+   "cpi_ate_sa",
+   "cpi_sa",
    "employees_man",
    "employees_ml",
    "gdp_ml",
@@ -607,6 +624,7 @@
    "imp_trad_cur",
    "pi_defl",
    "pi_trad_defl",
+   "pif_all",
    "ppi_ea",
    "py_man",
    "py_ml",

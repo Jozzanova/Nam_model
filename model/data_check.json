@@ -419,8 +419,8 @@
  "dropped": [],
  "added": [],
  "changed": true,
- "checked": "2026-12-18",
- "fetched": "2026-12-18",
+ "checked": "2026-12-22",
+ "fetched": "2026-12-22",
  "kept_from_cache": [],
  "failures": [],
  "last_quarter": {
@@ -439,7 +439,7 @@
  },
  "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in consumer prices (Statistics Norway), wages and productivity (Statistics Norway), national accounts (Statistics Norway), import prices (Statistics Norway), producer prices (Eurostat)",
  "last_update": {
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "summary": "New observations for 2026Q3: wages and productivity (Statistics Norway), national accounts (Statistics Norway); for 2026Q4: Norges Bank interest rates; revisions in consumer prices (Statistics Norway), wages and productivity (Statistics Norway), national accounts (Statistics Norway), import prices (Statistics Norway), producer prices (Eurostat)",
   "new_quarters": {
    "gdp_ml": [

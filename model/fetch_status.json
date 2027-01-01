@@ -1,6 +1,14 @@
 {
- "fetched": "2026-11-20",
+ "fetched": "2027-01-01",
  "refresh": true,
- "kept_from_cache": [],
+ "kept_from_cache": [
+  "ssb_14706_derived.json",
+  "ssb_14700_energy.json",
+  "ssb_09190_exp.json",
+  "ssb_08518_lfs.json",
+  "ssb_14483_lfs_sa.json",
+  "ssb_10540_reg_rate.json",
+  "ssb_08241_imp_price.json"
+ ],
  "failures": []
 }
